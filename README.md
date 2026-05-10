@@ -36,9 +36,6 @@ pip install pandas numpy openpyxl
 python debtor_cashflow_forecast.py \
     --cleared  fbl5n_cleared.csv \
     --open     fbl5n_open.csv
-
-# or try the demo first
-python debtor_cashflow_forecast.py --demo
 ```
 
 ---
