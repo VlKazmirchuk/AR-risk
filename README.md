@@ -1,11 +1,5 @@
 # Debtor Scoring & Cash Flow Forecast
 
-Built to fix a problem I kept running into in financial controlling: AR aging reports tell you what's overdue, but they don't tell you when the money is actually going to land. Every cash flow forecast ended up being a manual exercise of going through the open items list and making gut-feel adjustments per customer.
-
-This replaces that with a scoring model derived from SAP FBL5N payment history. Customers are scored by how they've actually behaved — not by credit ratings or gut feel — and that score drives the expected payment timing in the forecast.
-
----
-
 ## What it does
 
 Takes two FBL5N exports (cleared items for history, open items for current AR) and produces:
@@ -129,9 +123,3 @@ COLUMN_MAP = {
 ```
 
 Both German (`1.234,56`) and English (`1,234.56`) number formats are handled automatically, as are all common date formats.
-
----
-
-## License
-
-MIT
